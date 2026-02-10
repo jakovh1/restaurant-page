@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+}
+body, html {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: black;
+  padding: 15px;
+}
+
+header nav {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+header nav button {
+  color: whitesmoke;
+  background-color: black;
+  border: 1px whitesmoke solid;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+header nav button:hover {
+  text-decoration: underline;
+  background-color: rgba(75, 75, 75, 0.822);
+}
+
+#content {
+  background-color: #212121;
+  flex: 1;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("background_image.png");
+
+  height: 100%;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.home-page-container {
+  text-align: center;
+  width: 65%;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.35);
+  margin: 0 auto;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+}
